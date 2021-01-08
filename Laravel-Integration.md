@@ -1,4 +1,3 @@
-# Sample Controller For Laravel
 ## The M-PESA Controller
 We will need a controller to handle MPesa Transactions and save them to a database table of your choice. See [this example](examples/MpesaController.php) for sample code.
 
@@ -56,6 +55,6 @@ Route::prefix("lipwa")->group(function ()
 ```
 
 ### CSRF verification
-Remember to add `api/lipwa/*` to the `$except` array in `app/Http/Middleware/VerifyCsrfToken.php` to whitelist your endpoints so they can receive data from M-PESA.
+If need be, add `api/lipwa/*` to the `$except` array in `app/Http/Middleware/VerifyCsrfToken.php` to whitelist your endpoints so they can receive data from M-PESA.
 
 See [the README](README.md) for making and processing payment requests.
