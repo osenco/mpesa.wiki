@@ -1,4 +1,4 @@
-# The B2C (Business To Customer) API
+This documentation relates to B2C (Business To Customer) API
 
 ### Instantiating The Class
 
