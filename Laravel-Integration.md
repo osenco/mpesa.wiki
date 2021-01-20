@@ -53,6 +53,15 @@ Route::prefix("lipwa")->group(function ()
   Route::any("status", "MpesaController@status");
 });
 ```
+OR B2C
+
+```php
+Route::prefix("disburse")->group(function ()
+{
+  Route::any("results", "B2CController@results");
+  Route::any("timeout", "B2CController@timeout");
+});
+```
 
 ### CSRF verification
 If need be, add `api/lipwa/*` to the `$except` array in `app/Http/Middleware/VerifyCsrfToken.php` to whitelist your endpoints so they can receive data from M-PESA.
